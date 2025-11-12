@@ -1,1 +1,1 @@
-# amazon-clone-frontend
+amazon-homepage-design
