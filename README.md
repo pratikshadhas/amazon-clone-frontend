@@ -1,3 +1,5 @@
+amazon-clone-frontend
+
 Description
 
 A simple Amazon website clone built using only HTML and CSS.
